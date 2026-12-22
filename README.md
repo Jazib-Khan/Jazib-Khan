@@ -5,27 +5,26 @@
 	
 #### About Me
 
-Full Stack Developer. Degree in Computer Science, commercial experience as a Software Developer and have immersed myself in building robust, scalable applications.
+Full Stack Developer, degree in Computer Science with ongoing commercial experience as a Software Engineer.
 
 </center>
 
-#### I can code in...
+#### I often code in...
 <p float="left">
-	<img title="PHP" src="./images/php.png" width="48"/>
-	<img title="JavaScript" src="./images/js.png" width="48"/>
 	<img title="Python" src="./images/python.png" width="48"/>
+	<img title="PHP" src="./images/php.png" width="48"/>
+	<img title="Bash" src="./images/bash.png" width="48"/>
+	<img title="MySQL" src="./images/mysql.png" width="48"/>
+	<img title="JavaScript" src="./images/js.png" width="48"/>
 	<img title="HTML" src="./images/html.png" width="48"/>
 	<img title="CSS" src="./images/css.png" width="48"/>
-	<img title="MySQL" src="./images/mysql.png" width="48"/>
-	<img title="Bash" src="./images/bash.png" width="48"/>
 </p>
 
-#### I can use...
+#### I regularly use...
 
 <p float="left">
+	<img title="FastAPI" src="./images/fastapi.png" width="48"/>
 	<img title="Laravel" src="./images/laravel.png" width="48"/>
-	<img title="Livewire" src="./images/livewire.png" width="48"/>
-	<img title="React" src="./images/react.png" width="48"/>
 	<img title="Linux" src="./images/linux.png" width="48"/>
 	<img title="Vim" src="./images/vim.png" width="48"/>
 	<img title="Git" src="./images/git.png" width="48"/>
